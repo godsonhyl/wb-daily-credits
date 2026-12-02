@@ -51,7 +51,7 @@ author: huyl
 # 0) 先自检本机登录态与接口连通性
 python scripts/wb_daily_credits.py doctor
 
-# 1) 只读巡检，看看今天能领多少（不改任何状态）
+# 1) 只读巡检，查看当日可领取的积分（不变更任何状态）
 python scripts/wb_daily_credits.py run --dry-run
 
 # 2) 真正跑闭环

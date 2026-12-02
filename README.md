@@ -86,4 +86,4 @@ schtasks /create /sc daily /st 09:00 /tn wb-daily-credits /tr "python C:\Users\<
 
 ## 八、许可
 
-MIT，见 `LICENSE.txt`。作者署名保留原作者。
+MIT，见 `LICENSE.txt`。作者署名保留原作者。额外声明见 `NOTICE.md`（本技能直连客户端未公开接口，非官方开放 API）。

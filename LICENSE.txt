@@ -19,10 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Additional notice: this skill talks to undocumented, client-internal HTTP
-endpoints of WorkBuddy. Those endpoints are not a public API and may change or
-be withdrawn at any time. Use it only with your own logged-in account and in
-compliance with the applicable platform terms. See SKILL.md "适用范围与合规".
